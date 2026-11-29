@@ -5,7 +5,41 @@ import { LorenzAttractor, POINT_BUFFER_CAPACITY } from "./lorenz-attractor.js";
 
 const canvas = document.getElementById("canvas");
 const view = createCanvasView(canvas);
-const colors = ["#f47763", "#b8ea72", "#54ddc2"];
+const colors = [
+  "#ff6b6b",
+  "#4dabf7",
+  "#c7f464",
+  "#9775fa",
+  "#ffa94d",
+  "#54ddc2",
+  "#e64980",
+  "#748ffc",
+  "#ffd166",
+  "#da77f2",
+  "#20c997",
+  "#ff8787",
+  "#339af0",
+  "#a9e34b",
+  "#be4bdb",
+  "#15aabf",
+  "#f783ac",
+  "#94d82d",
+  "#845ef7",
+  "#ff9f1c",
+  "#66d9e8",
+  "#f06595",
+  "#63e6be",
+  "#fcc419",
+  "#5c7cfa",
+  "#8ce99a",
+  "#ff5e5b",
+  "#b197fc",
+  "#38d9c8",
+  "#e599f7",
+  "#91a7ff",
+  "#ff8e72",
+];
+
 const POINTS_PER_FRAME = 1;
 
 let attractors = [];
